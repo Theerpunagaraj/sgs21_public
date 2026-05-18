@@ -1,0 +1,2 @@
+Hi everyone this is to demontrate git
+Hi this is my 2nd commit
